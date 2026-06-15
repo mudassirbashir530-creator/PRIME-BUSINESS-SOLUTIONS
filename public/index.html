@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script>
+    (function() {
+      try {
+        var originalFetch = window.fetch;
+        var currentFetch = originalFetch;
+        Object.defineProperty(window, 'fetch', {
+          configurable: true,
+          enumerable: true,
+          get: function() {
+            return currentFetch;
+          },
+          set: function(val) {
+            currentFetch = val;
+          }
+        });
+      } catch (e) {
+        console.warn('Unable to patch fetch getter/setter:', e);
+      }
+    })();
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prime Business Solutions | Home</title>
+</head>
+<body style="margin: 0; padding: 0; background-color: #f8fafc; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; color: #334155; line-height: 1.6;">
+
+  <!-- Outer page wrapper with background padding -->
+  <div id="wrapper" style="max-width: 1100px; margin: 40px auto; background-color: #ffffff; box-shadow: 0 10px 25px -5px rgba(30, 58, 138, 0.1), 0 8px 10px -6px rgba(30, 58, 138, 0.1); border-radius: 12px; overflow: hidden; border: 1px solid #e2e8f0;">
+    
+    <!-- Top Brand Header Banner -->
+    <header style="background-color: #1e3a8a; padding: 35px 30px; text-align: center; border-bottom: 4px solid #2563eb; background-image: linear-gradient(135deg, #1e3a8a 0%, #0f172a 100%);">
+      <div style="display: inline-flex; align-items: center; gap: 10px; margin-bottom: 5px;">
+        <div style="width: 32px; height: 32px; background-color: #ffffff; rounded: 4px; border-radius: 4px; display: flex; align-items: center; justify-content: center; font-weight: 900; color: #1e3a8a; font-size: 20px;">P</div>
+        <h1 id="brand-title" style="margin: 0; color: #ffffff; font-size: 34px; font-weight: 800; letter-spacing: 1px;">
+          PRIME BUSINESS SOLUTIONS
+        </h1>
+      </div>
+      <p style="margin: 5px 0 0 0; color: #93c5fd; font-size: 15px; font-style: italic; font-weight: 500; letter-spacing: 0.5px;">
+        Empowering Growth Through Innovation, Strategy & Operational Excellence
+      </p>
+    </header>
+
+    <!-- Navigation Bar Requirements -->
+    <nav style="background-color: #1e293b; padding: 14px 0; text-align: center; border-bottom: 4px solid #2563eb;">
+      <div style="display: flex; justify-content: center; flex-wrap: wrap; gap: 8px;">
+        <a id="nav-home" href="index.html" style="color: #ffffff; text-decoration: none; font-weight: 600; padding: 8px 18px; border-radius: 4px; font-size: 14px; background-color: #2563eb; transition: background-color 0.3s;" onmouseover="this.style.backgroundColor='#1d4ed8';" onmouseout="this.style.backgroundColor='#2563eb';">Home</a>
+        <a id="nav-about" href="about.html" style="color: #e2e8f0; text-decoration: none; font-weight: 500; padding: 8px 18px; border-radius: 4px; font-size: 14px; transition: all 0.3s;" onmouseover="this.style.backgroundColor='#334155'; this.style.color='#ffffff';" onmouseout="this.style.backgroundColor='transparent'; this.style.color='#e2e8f0';">About Us</a>
+        <a id="nav-services" href="services.html" style="color: #e2e8f0; text-decoration: none; font-weight: 500; padding: 8px 18px; border-radius: 4px; font-size: 14px; transition: all 0.3s;" onmouseover="this.style.backgroundColor='#334155'; this.style.color='#ffffff';" onmouseout="this.style.backgroundColor='transparent'; this.style.color='#e2e8f0';">Services</a>
+        <a id="nav-gallery" href="gallery.html" style="color: #e2e8f0; text-decoration: none; font-weight: 500; padding: 8px 18px; border-radius: 4px; font-size: 14px; transition: all 0.3s;" onmouseover="this.style.backgroundColor='#334155'; this.style.color='#ffffff';" onmouseout="this.style.backgroundColor='transparent'; this.style.color='#e2e8f0';">Gallery</a>
+        <a id="nav-contact" href="contact.html" style="color: #e2e8f0; text-decoration: none; font-weight: 500; padding: 8px 18px; border-radius: 4px; font-size: 14px; transition: all 0.3s;" onmouseover="this.style.backgroundColor='#334155'; this.style.color='#ffffff';" onmouseout="this.style.backgroundColor='transparent'; this.style.color='#e2e8f0';">Contact Us</a>
+        <a id="nav-faq" href="faq.html" style="color: #e2e8f0; text-decoration: none; font-weight: 500; padding: 8px 18px; border-radius: 4px; font-size: 14px; transition: all 0.3s;" onmouseover="this.style.backgroundColor='#334155'; this.style.color='#ffffff';" onmouseout="this.style.backgroundColor='transparent'; this.style.color='#e2e8f0';">FAQ</a>
+        <a id="nav-location" href="location.html" style="color: #e2e8f0; text-decoration: none; font-weight: 500; padding: 8px 18px; border-radius: 4px; font-size: 14px; transition: all 0.3s;" onmouseover="this.style.backgroundColor='#334155'; this.style.color='#ffffff';" onmouseout="this.style.backgroundColor='transparent'; this.style.color='#e2e8f0';">Location</a>
+      </div>
+    </nav>
+
+    <!-- Hero Banner Section -->
+    <div id="hero-section" style="position: relative; height: 380px; background-color: #0f172a; overflow: hidden;">
+      <img src="https://picsum.photos/seed/prime_hero/1100/380" alt="Prime Business Solutions Hero Banner" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.45; display: block;" referrerpolicy="no-referrer">
+      <div style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background-image: linear-gradient(to right, rgba(30, 58, 138, 0.85), rgba(15, 23, 42, 0.85));"></div>
+      <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); text-align: center; width: 85%; color: #ffffff; z-index: 5;">
+        <h2 style="font-size: 42px; margin: 0; font-weight: 800; text-shadow: 2px 2px 4px rgba(0,0,0,0.6); letter-spacing: -0.5px; line-height: 1.2;">Empowering Growth Through Innovation</h2>
+        <p style="font-size: 18px; margin: 15px auto 25px auto; max-width: 700px; text-shadow: 1px 1px 4px rgba(0,0,0,0.6); color: #bfdbfe; font-weight: 400; font-style: italic;">
+          Leading Management Consultancy Firm in Karachi, Pakistan.
+        </p>
+        <div style="display: flex; gap: 15px; justify-content: center;">
+          <a href="services.html" style="background-color: #ffffff; color: #1e3a8a; padding: 12px 24px; border-radius: 6px; font-weight: bold; text-decoration: none; font-size: 14px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.15); transition: background-color 0.2s;" onmouseover="this.style.backgroundColor='#eff6ff';" onmouseout="this.style.backgroundColor='#ffffff';">Our Services</a>
+          <a href="contact.html" style="border: 2px solid #ffffff; color: #ffffff; padding: 10px 22px; border-radius: 6px; font-weight: bold; text-decoration: none; font-size: 14px; transition: background-color 0.2s;" onmouseover="this.style.backgroundColor='rgba(255,255,255,0.1)';" onmouseout="this.style.backgroundColor='transparent';">Book Consultation</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Content Area Grid -->
+    <main style="padding: 40px;">
+      
+      <!-- Company Introduction & Welcome Message -->
+      <section id="welcome-message" style="margin-bottom: 40px; text-align: center;">
+        <h2 style="color: #1e3a8a; font-size: 30px; font-weight: 700; border-bottom: 2px solid #eff6ff; padding-bottom: 15px; margin-top: 0; text-transform: capitalize;">
+          Welcome to Prime Business Solutions
+        </h2>
+        <p style="font-size: 16px; max-width: 850px; margin: 20px auto; color: #475569; text-align: justify; line-height: 1.8;">
+          At <strong>Prime Business Solutions</strong>, we provide industry-leading strategic advisory and operational consulting. Our tailored business consultation assists organizations and individual entrepreneurs globally in making informed decisions, streamlining operations, and achieving structured financial victory. We deliver top-tier, custom solutions aimed at refining resource efficiency and building robust workflows.
+        </p>
+        <hr style="border: 0; border-top: 1px dotted #bfdbfe; margin: 30px 0;">
+      </section>
+
+      <!-- Business Objectives & Consultancy Overview Cards -->
+      <div style="display: flex; flex-wrap: wrap; gap: 30px; margin-bottom: 40px;">
+        
+        <!-- Objective Card -->
+        <article id="objectives-card" style="flex: 1 1 450px; background-color: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 30px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05); border-top: 4px solid #1e3a8a;">
+          <h3 style="color: #1e3a8a; font-size: 20px; margin-top: 0; border-bottom: 2px solid #eff6ff; padding-bottom: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">
+            Our Business Objectives
+          </h3>
+          <p style="margin-bottom: 15px; font-size: 14px; color: #475569;">We seek to equip companies with the management frameworks and planning clarity required to ensure peak performance in today's landscape. Our primary objectives include:</p>
+          <ol style="margin-left: 0; padding-left: 20px; color: #475569; font-size: 14px;">
+            <li style="margin-bottom: 10px;"><strong>Sustainable Efficiency</strong> – Cultivate agile operating platforms designed to maximize value returns.</li>
+            <li style="margin-bottom: 10px;"><strong>Strategic Positioning</strong> – Expand our client's unique market share and competitive leadership.</li>
+            <li style="margin-bottom: 10px;"><strong>Risk Abatement</strong> – Deploy proactive operational systems to preempt volatile external risks.</li>
+            <li style="margin-bottom: 10px;"><strong>Human Capital Elevation</strong> – Refine internal staff workflows, recruitment guidelines, and performance metrics.</li>
+          </ol>
+        </article>
+
+        <!-- Consultancy Overview Card -->
+        <article id="overview-card" style="flex: 1 1 450px; background-color: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 30px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05); border-top: 4px solid #1e3a8a;">
+          <h3 style="color: #1e3a8a; font-size: 20px; margin-top: 0; border-bottom: 2px solid #eff6ff; padding-bottom: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">
+            Consultancy Overview
+          </h3>
+          <p style="margin-bottom: 15px; font-size: 14px; color: #475569;">Our methods center on meticulous diagnostics and empirical business analytics rather than generic roadmaps. At Prime Business Solutions, we are dedicated to helping our clients grow with stability. We promise:</p>
+          <ul style="margin-left: 0; padding-left: 20px; color: #475569; font-size: 14px;">
+            <li style="margin-bottom: 10px;">Highly customizable consultancy models specific to market verticals.</li>
+            <li style="margin-bottom: 10px;">Hands-on strategic advisory with deep industry experts.</li>
+            <li style="margin-bottom: 10px;">Innovative utilization of modern automation, AI frameworks, and planning tools.</li>
+            <li style="margin-bottom: 10px;">Clear accountability through continuous client interaction.</li>
+          </ul>
+        </article>
+
+      </div>
+
+      <!-- Feature Split Columns (Information for Entrepreneurs vs Organizations) -->
+      <section style="display: flex; flex-wrap: wrap; gap: 30px; margin-bottom: 40px; background-color: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px; overflow: hidden; box-shadow: inset 0 2px 4px rgba(0,0,0,0.02);">
+        
+        <!-- Entrepreneurs Segment -->
+        <div style="flex: 1 1 300px; padding: 35px; border-right: 1px solid #e2e8f0; background-color: #ffffff;">
+          <h3 style="color: #1e3a8a; font-size: 22px; margin-top: 0; font-weight: 700;">For Ambitious Entrepreneurs</h3>
+          <span style="display: inline-block; background-color: #f59e0b; color: #0f172a; font-size: 11px; font-weight: bold; padding: 3px 8px; border-radius: 4px; margin-bottom: 18px; text-transform: uppercase; letter-spacing: 0.5px;">Startup Acceleration</span>
+          <p style="text-align: justify; margin: 0 0 20px 0; font-size: 14px; color: #475569; line-height: 1.7;">
+            Navigating the initial operational phases of a brand-new firm requires clean legal guidance, structured feasibility audits, and financial blueprints. Our advisory package provides early-stage pioneers with investor-ready planning, product market fit testing, and dynamic marketing setups.
+          </p>
+          <a href="services.html" style="color: #2563eb; text-decoration: none; font-weight: 600; font-size: 14px;" onmouseover="this.style.textDecoration='underline';" onmouseout="this.style.textDecoration='none';">Explore Startup Services &rarr;</a>
+        </div>
+
+        <!-- Corporate Segment -->
+        <div style="flex: 1 1 300px; padding: 35px; background-color: #ffffff;">
+          <h3 style="color: #1e3a8a; font-size: 22px; margin-top: 0; font-weight: 700;">For Global Organizations</h3>
+          <span style="display: inline-block; background-color: #2563eb; color: #ffffff; font-size: 11px; font-weight: bold; padding: 3px 8px; border-radius: 4px; margin-bottom: 18px; text-transform: uppercase; letter-spacing: 0.5px;">Enterprise Modernization</span>
+          <p style="text-align: justify; margin: 0 0 20px 0; font-size: 14px; color: #475569; line-height: 1.7;">
+            Large enterprise channels require deep change-management frameworks, customized recruitment blueprints, supply chain automation, and corporate fiscal planning. We orchestrate comprehensive internal diagnostic sweeps to elevate departmental yield and unlock key operational margins.
+          </p>
+          <a href="services.html" style="color: #2563eb; text-decoration: none; font-weight: 600; font-size: 14px;" onmouseover="this.style.textDecoration='underline';" onmouseout="this.style.textDecoration='none';">Explore Enterprise Services &rarr;</a>
+        </div>
+
+      </section>
+
+      <!-- Student Notice Box - University Assignment style -->
+      <div style="background-color: #eff6ff; p-4 rounded-lg border border-blue-100; border: 1px solid #bfdbfe; padding: 18px; border-radius: 8px; margin-bottom: 40px;">
+        <h3 style="font-weight: bold; color: #1e3a8a; text-sm mb-1; font-size: 14px; margin: 0 0 5px 0;">Student Assignment Notice</h3>
+        <p style="text-[11px] text-blue-800 leading-tight; font-size: 12px; margin: 0; color: #1e40af;">
+          This business development website is constructed as an academic university assignment project illustrating pristine nesting validation, inline CSS rules, and semantic component architectures.
+        </p>
+      </div>
+
+      <!-- Images Showcase Rows -->
+      <section style="margin-bottom: 40px;">
+        <h3 style="color: #1e3a8a; font-size: 24px; text-align: center; margin-bottom: 25px; font-weight: 700;">Our Workspace & Corporate Environment</h3>
+        
+        <div style="display: flex; flex-wrap: wrap; gap: 20px; justify-content: center;">
+          <!-- Corporate Image 1 -->
+          <div style="flex: 1 1 450px; border: 1px solid #e2e8f0; padding: 10px; background-color: #ffffff; border-radius: 12px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);">
+            <img src="https://picsum.photos/seed/prime_office/600/400" alt="Modern office architecture - Prime Business Solutions" style="width: 100%; height: auto; border-radius: 8px; display: block;" referrerpolicy="no-referrer">
+            <p style="text-align: center; font-size: 13px; font-style: italic; color: #64748b; margin: 12px 0 2px 0;">Our administrative headquarters in the main business district.</p>
+          </div>
+          <!-- Corporate Image 2 -->
+          <div style="flex: 1 1 450px; border: 1px solid #e2e8f0; padding: 10px; background-color: #ffffff; border-radius: 12px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);">
+            <img src="https://picsum.photos/seed/prime_meeting/600/400" alt="Executive consulting workshop - Prime Business Solutions" style="width: 100%; height: auto; border-radius: 8px; display: block;" referrerpolicy="no-referrer">
+            <p style="text-align: center; font-size: 13px; font-style: italic; color: #64748b; margin: 12px 0 2px 0;">An active board-level consulting assembly with executive shareholders.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services Summary section -->
+      <section style="background-color: #0f172a; color: #ffffff; padding: 40px 30px; border-radius: 12px; text-align: center; background-image: linear-gradient(135deg, #1e3a8a 0%, #0f172a 100%); box-shadow: 0 10px 15px -3px rgba(30, 58, 138, 0.2);">
+        <h3 style="color: #ffffff; font-size: 26px; margin-top: 0; font-weight: 800; letter-spacing: -0.5px;">Ready to Accelerate Your Organization?</h3>
+        <p style="max-width: 750px; margin: 15px auto 25px auto; color: #93c5fd; font-size: 15px;">We offer client-proven execution structures spanning Business Planning, Marketing Tactics, HR Orchestration, Financial Consulting, and high-stakes Project Supervision.</p>
+        <a href="services.html" style="display: inline-block; background-color: #ffffff; color: #1e3a8a; text-decoration: none; font-weight: 700; padding: 12px 30px; border-radius: 6px; font-size: 14px; border: none; cursor: pointer; transition: all 0.3s; box-shadow: 0 4px 6px rgba(0,0,0,0.1);" onmouseover="this.style.backgroundColor='#eff6ff'; this.style.transform='translateY(-1px)';" onmouseout="this.style.backgroundColor='#ffffff'; this.style.transform='translateY(0)';">
+          Browse Our Comprehensive Services Suite
+        </a>
+      </section>
+
+    </main>
+
+    <!-- Footer Requirement -->
+    <footer style="background-color: #0f172a; color: #94a3b8; border-top: 5px solid #2563eb; padding: 45px 40px; font-size: 14px;">
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 30px; margin-bottom: 25px;">
+        <div style="flex: 1 1 250px;">
+          <h4 style="color: #ffffff; font-size: 16px; margin: 0 0 12px 0; font-weight: bold; text-transform: uppercase; letter-spacing: 0.5px;">Prime Business Solutions</h4>
+          <p style="margin: 0; line-height: 1.6; color: #94a3b8;">Your dependable, professional growth companion. We support businesses and startups to optimize, structure and build world-level brands.</p>
+        </div>
+        <div style="flex: 1 1 250px;">
+          <h4 style="color: #ffffff; font-size: 16px; margin: 0 0 12px 0; font-weight: bold; text-transform: uppercase; letter-spacing: 0.5px;">Contact Details</h4>
+          <p style="margin: 0 0 6px 0; color: #cbd5e1;"><strong>Phone:</strong> +92-21-1234567</p>
+          <p style="margin: 0; color: #cbd5e1;"><strong>Email:</strong> <a href="mailto:info@primebusinesssolutions.com" style="color: #93c5fd; text-decoration: none; font-weight: 500;">info@primebusinesssolutions.com</a></p>
+        </div>
+        <div style="flex: 1 1 250px;">
+          <h4 style="color: #ffffff; font-size: 16px; margin: 0 0 12px 0; font-weight: bold; text-transform: uppercase; letter-spacing: 0.5px;">Office Address</h4>
+          <p style="margin: 0; line-height: 1.6; color: #cbd5e1;">Business Center, Main Commercial Road,<br>Karachi, Pakistan</p>
+        </div>
+      </div>
+      <hr style="border: 0; border-top: 1px solid #1e293b; margin: 25px 0;">
+      <div style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; color: #64748b; font-size: 12px;">
+        <div>&copy; 2025 Prime Business Solutions. All Rights Reserved.</div>
+        <div style="font-style: italic;">University Assignment Project | Batch 2025</div>
+      </div>
+    </footer>
+
+  </div>
+
+</body>
+</html>

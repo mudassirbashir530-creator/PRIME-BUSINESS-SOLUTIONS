@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script>
+    (function() {
+      try {
+        var originalFetch = window.fetch;
+        var currentFetch = originalFetch;
+        Object.defineProperty(window, 'fetch', {
+          configurable: true,
+          enumerable: true,
+          get: function() {
+            return currentFetch;
+          },
+          set: function(val) {
+            currentFetch = val;
+          }
+        });
+      } catch (e) {
+        console.warn('Unable to patch fetch getter/setter:', e);
+      }
+    })();
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prime Business Solutions | Services</title>
+</head>
+<body style="margin: 0; padding: 0; background-color: #f8fafc; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; color: #334155; line-height: 1.6;">
+
+  <!-- Outer page wrapper with background padding -->
+  <div id="wrapper" style="max-width: 1100px; margin: 40px auto; background-color: #ffffff; box-shadow: 0 10px 25px -5px rgba(30, 58, 138, 0.1), 0 8px 10px -6px rgba(30, 58, 138, 0.1); border-radius: 12px; overflow: hidden; border: 1px solid #e2e8f0;">
+    
+    <!-- Top Brand Header Banner -->
+    <header style="background-color: #1e3a8a; padding: 35px 30px; text-align: center; border-bottom: 4px solid #2563eb; background-image: linear-gradient(135deg, #1e3a8a 0%, #0f172a 100%);">
+      <div style="display: inline-flex; align-items: center; gap: 10px; margin-bottom: 5px;">
+        <div style="width: 32px; height: 32px; background-color: #ffffff; rounded: 4px; border-radius: 4px; display: flex; align-items: center; justify-content: center; font-weight: 900; color: #1e3a8a; font-size: 20px;">P</div>
+        <h1 id="brand-title" style="margin: 0; color: #ffffff; font-size: 34px; font-weight: 800; letter-spacing: 1px;">
+          PRIME BUSINESS SOLUTIONS
+        </h1>
+      </div>
+      <p style="margin: 5px 0 0 0; color: #93c5fd; font-size: 15px; font-style: italic; font-weight: 500; letter-spacing: 0.5px;">
+        Empowering Growth Through Innovation, Strategy & Operational Excellence
+      </p>
+    </header>
+
+    <!-- Navigation Bar Requirements -->
+    <nav style="background-color: #1e293b; padding: 14px 0; text-align: center; border-bottom: 4px solid #2563eb;">
+      <div style="display: flex; justify-content: center; flex-wrap: wrap; gap: 8px;">
+        <a id="nav-home" href="index.html" style="color: #e2e8f0; text-decoration: none; font-weight: 500; padding: 8px 18px; border-radius: 4px; font-size: 14px; transition: all 0.3s;" onmouseover="this.style.backgroundColor='#334155'; this.style.color='#ffffff';" onmouseout="this.style.backgroundColor='transparent'; this.style.color='#e2e8f0';">Home</a>
+        <a id="nav-about" href="about.html" style="color: #e2e8f0; text-decoration: none; font-weight: 500; padding: 8px 18px; border-radius: 4px; font-size: 14px; transition: all 0.3s;" onmouseover="this.style.backgroundColor='#334155'; this.style.color='#ffffff';" onmouseout="this.style.backgroundColor='transparent'; this.style.color='#e2e8f0';">About Us</a>
+        <a id="nav-services" href="services.html" style="color: #ffffff; text-decoration: none; font-weight: 600; padding: 8px 18px; border-radius: 4px; font-size: 14px; background-color: #2563eb; transition: background-color 0.3s;" onmouseover="this.style.backgroundColor='#1d4ed8';" onmouseout="this.style.backgroundColor='#2563eb';">Services</a>
+        <a id="nav-gallery" href="gallery.html" style="color: #e2e8f0; text-decoration: none; font-weight: 500; padding: 8px 18px; border-radius: 4px; font-size: 14px; transition: all 0.3s;" onmouseover="this.style.backgroundColor='#334155'; this.style.color='#ffffff';" onmouseout="this.style.backgroundColor='transparent'; this.style.color='#e2e8f0';">Gallery</a>
+        <a id="nav-contact" href="contact.html" style="color: #e2e8f0; text-decoration: none; font-weight: 500; padding: 8px 18px; border-radius: 4px; font-size: 14px; transition: all 0.3s;" onmouseover="this.style.backgroundColor='#334155'; this.style.color='#ffffff';" onmouseout="this.style.backgroundColor='transparent'; this.style.color='#e2e8f0';">Contact Us</a>
+        <a id="nav-faq" href="faq.html" style="color: #e2e8f0; text-decoration: none; font-weight: 500; padding: 8px 18px; border-radius: 4px; font-size: 14px; transition: all 0.3s;" onmouseover="this.style.backgroundColor='#334155'; this.style.color='#ffffff';" onmouseout="this.style.backgroundColor='transparent'; this.style.color='#e2e8f0';">FAQ</a>
+        <a id="nav-location" href="location.html" style="color: #e2e8f0; text-decoration: none; font-weight: 500; padding: 8px 18px; border-radius: 4px; font-size: 14px; transition: all 0.3s;" onmouseover="this.style.backgroundColor='#334155'; this.style.color='#ffffff';" onmouseout="this.style.backgroundColor='transparent'; this.style.color='#e2e8f0';">Location</a>
+      </div>
+    </nav>
+
+    <!-- Main Content Area -->
+    <main style="padding: 40px;">
+      
+      <!-- Section Header -->
+      <section style="margin-bottom: 40px; text-align: center;">
+        <h2 style="color: #1e3a8a; font-size: 30px; font-weight: 700; border-bottom: 2px solid #eff6ff; padding-bottom: 15px; margin-top: 0;">Our Specialized Business Services</h2>
+        <p style="font-size: 16px; max-width: 800px; margin: 15px auto 0 auto; color: #475569; line-height: 1.8;">
+          We operate across five multi-disciplinary strategic pillars to support startup validation, operational refinement, digital transitions, and investment strategies.
+        </p>
+      </section>
+
+      <!-- Services Cards Grid (With Icons, titles, and list items) -->
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 24px; margin-bottom: 50px;">
+        
+        <!-- Service Card 1: Business Planning -->
+        <article style="background-color: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 25px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05); border-top: 4px solid #1e3a8a; transition: transform 0.2s;" onmouseover="this.style.transform='translateY(-2px)';" onmouseout="this.style.transform='translateY(0)';">
+          <div style="color: #2563eb; font-weight: bold; font-size: 14px; text-transform: uppercase; margin-bottom: 10px; letter-spacing: 0.5px;">01. Business Planning</div>
+          <h3 style="color: #1e3a8a; font-size: 20px; margin: 0 0 12px 0; font-weight: bold;">Corporate Structuring</h3>
+          <p style="font-size: 14px; color: #475569; margin: 0 0 15px 0;">Comprehensive blueprints outlining corporate scaling, operational milestones, and competitive positioning audits.</p>
+          <ul style="padding-left: 18px; font-size: 13px; color: #475569; margin: 0;">
+            <li style="margin-bottom: 5px;">Comprehensive Feasibility Investigations</li>
+            <li style="margin-bottom: 5px;">Competitor and SWOT Profiling</li>
+            <li style="margin-bottom: 5px;">Investor-Ready Presentations</li>
+          </ul>
+        </article>
+
+        <!-- Service Card 2: HR Management -->
+        <article style="background-color: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 25px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05); border-top: 4px solid #1e3a8a; transition: transform 0.2s;" onmouseover="this.style.transform='translateY(-2px)';" onmouseout="this.style.transform='translateY(0)';">
+          <div style="color: #2563eb; font-weight: bold; font-size: 14px; text-transform: uppercase; margin-bottom: 10px; letter-spacing: 0.5px;">02. HR Management</div>
+          <h3 style="color: #1e3a8a; font-size: 20px; margin: 0 0 12px 0; font-weight: bold;">Workplace Optimization</h3>
+          <p style="font-size: 14px; color: #475569; margin: 0 0 15px 0;">Talent acquisition protocols, staff evaluation dashboards, compliance structures, and cultural management.</p>
+          <ul style="padding-left: 18px; font-size: 13px; color: #475569; margin: 0;">
+            <li style="margin-bottom: 5px;">Key KPI Allocation Frameworks</li>
+            <li style="margin-bottom: 5px;">Recruitment System Configurations</li>
+            <li style="margin-bottom: 5px;">Leadership Workshop Orchestrations</li>
+          </ul>
+        </article>
+
+        <!-- Service Card 3: Financial Advisory -->
+        <article style="background-color: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 25px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05); border-top: 4px solid #1e3a8a; transition: transform 0.2s;" onmouseover="this.style.transform='translateY(-2px)';" onmouseout="this.style.transform='translateY(0)';">
+          <div style="color: #2563eb; font-weight: bold; font-size: 14px; text-transform: uppercase; margin-bottom: 10px; letter-spacing: 0.5px;">03. Financial Advisory</div>
+          <h3 style="color: #1e3a8a; font-size: 20px; margin: 0 0 12px 0; font-weight: bold;">Asset Security & Planning</h3>
+          <p style="font-size: 14px; color: #475569; margin: 0 0 15px 0;">Asset allocations, tax optimization matrices, risk mitigation protocols, and equity structure management.</p>
+          <ul style="padding-left: 18px; font-size: 13px; color: #475569; margin: 0;">
+            <li style="margin-bottom: 5px;">Cashflow Stabilization Audits</li>
+            <li style="margin-bottom: 5px;">Tax Mitigation Alignments</li>
+            <li style="margin-bottom: 5px;">Operational Risk Diagnostics</li>
+          </ul>
+        </article>
+
+      </div>
+
+      <!-- Detail Showcase of Primary Services (With Structured HTML Table) -->
+      <section style="margin-bottom: 50px;">
+        <h3 style="color: #1e3a8a; font-size: 24px; text-align: center; margin-bottom: 25px; font-weight: 700;">Service Cost & Duration Specifications</h3>
+        
+        <!-- Tabular Representation of Corporate Packages -->
+        <div style="background-color: #ffffff; border: 1px solid #cbd5e1; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);">
+          <table style="width: 100%; text-align: left; border-collapse: collapse; font-size: 14px;">
+            <thead>
+              <tr style="background-image: linear-gradient(to right, #1e3a8a, #0f172a); color: #ffffff;">
+                <th style="padding: 18px 20px; border-bottom: 3px solid #2563eb; font-weight: 600;">Service Name</th>
+                <th style="padding: 18px 20px; border-bottom: 3px solid #2563eb; font-weight: 600;">Service Description</th>
+                <th style="padding: 18px 20px; border-bottom: 3px solid #2563eb; font-weight: 600;">Cost (PKR)</th>
+                <th style="padding: 18px 20px; border-bottom: 3px solid #2563eb; font-weight: 600;">Project Duration</th>
+              </tr>
+            </thead>
+            <tbody style="color: #475569;">
+              <tr style="border-bottom: 1px solid #e2e8f0; transition: background-color 0.2s;" onmouseover="this.style.backgroundColor='#eff6ff';" onmouseout="this.style.backgroundColor='transparent';">
+                <td style="padding: 16px 20px; font-weight: bold; color: #1e3a8a;">Marketing Strategy</td>
+                <td style="padding: 16px 20px;">Comprehensive digital and physical outreach with brand alignment audits.</td>
+                <td style="padding: 16px 20px; font-weight: 600;">50,000</td>
+                <td style="padding: 16px 20px;">4 Weeks</td>
+              </tr>
+              <tr style="background-color: #f8fafc; border-bottom: 1px solid #e2e8f0; transition: background-color 0.2s;" onmouseover="this.style.backgroundColor='#eff6ff';" onmouseout="this.style.backgroundColor='#f8fafc';">
+                <td style="padding: 16px 20px; font-weight: bold; color: #1e3a8a;">Project Management</td>
+                <td style="padding: 16px 20px;">End-to-end lifecycle supervision, agile reporting sprints, and SLA setups.</td>
+                <td style="padding: 16px 20px; font-weight: 600;">75,000</td>
+                <td style="padding: 16px 20px;">Per Project</td>
+              </tr>
+              <tr style="border-bottom: 1px solid #e2e8f0; transition: background-color 0.2s;" onmouseover="this.style.backgroundColor='#eff6ff';" onmouseout="this.style.backgroundColor='transparent';">
+                <td style="padding: 16px 20px; font-weight: bold; color: #1e3a8a;">Corporate Restructuring</td>
+                <td style="padding: 16px 20px;">Internal pipeline reviews, organizational design, and role realignment mapping.</td>
+                <td style="padding: 16px 20px; font-weight: 600;">120,000</td>
+                <td style="padding: 16px 20px;">8 Weeks</td>
+              </tr>
+              <tr style="background-color: #f8fafc; transition: background-color 0.2s;" onmouseover="this.style.backgroundColor='#eff6ff';" onmouseout="this.style.backgroundColor='#f8fafc';">
+                <td style="padding: 16px 20px; font-weight: bold; color: #1e3a8a;">Startup Advisory</td>
+                <td style="padding: 16px 20px;">Basic business planning, financial projection generation, and legal registrations.</td>
+                <td style="padding: 16px 20px; font-weight: 600;">40,000</td>
+                <td style="padding: 16px 20px;">3 Weeks</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- CTA Book Appointment Wrapper -->
+      <section style="background-color: #f8fafc; border: 1px solid #cbd5e1; border-top: 4px solid #2563eb; border-radius: 12px; padding: 35px 30px; text-align: center; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.02);">
+        <h3 style="color: #1e3a8a; font-size: 24px; margin-top: 0; font-weight: bold;">Unlock Operational Freedom</h3>
+        <p style="font-size: 15px; max-width: 700px; margin: 12px auto 25px auto; color: #475569;">Connect with qualified management experts today to organize strategic sprints, refine resource utilization, and secure predictable growth channels.</p>
+        <a href="contact.html" style="display: inline-block; background-color: #2563eb; color: #ffffff; text-decoration: none; font-weight: bold; padding: 12px 30px; border-radius: 6px; font-size: 14px; transition: background-color 0.2s;" onmouseover="this.style.backgroundColor='#1d4ed8';" onmouseout="this.style.backgroundColor='#2563eb';">Book Your Strategy Audit Now</a>
+      </section>
+
+    </main>
+
+    <!-- Footer Requirement -->
+    <footer style="background-color: #0f172a; color: #94a3b8; border-top: 5px solid #2563eb; padding: 45px 40px; font-size: 14px;">
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 30px; margin-bottom: 25px;">
+        <div style="flex: 1 1 250px;">
+          <h4 style="color: #ffffff; font-size: 16px; margin: 0 0 12px 0; font-weight: bold; text-transform: uppercase; letter-spacing: 0.5px;">Prime Business Solutions</h4>
+          <p style="margin: 0; line-height: 1.6; color: #94a3b8;">Your dependable, professional growth companion. We support businesses and startups to optimize, structure and build world-level brands.</p>
+        </div>
+        <div style="flex: 1 1 250px;">
+          <h4 style="color: #ffffff; font-size: 16px; margin: 0 0 12px 0; font-weight: bold; text-transform: uppercase; letter-spacing: 0.5px;">Contact Details</h4>
+          <p style="margin: 0 0 6px 0; color: #cbd5e1;"><strong>Phone:</strong> +92-21-1234567</p>
+          <p style="margin: 0; color: #cbd5e1;"><strong>Email:</strong> <a href="mailto:info@primebusinesssolutions.com" style="color: #93c5fd; text-decoration: none; font-weight: 500;">info@primebusinesssolutions.com</a></p>
+        </div>
+        <div style="flex: 1 1 250px;">
+          <h4 style="color: #ffffff; font-size: 16px; margin: 0 0 12px 0; font-weight: bold; text-transform: uppercase; letter-spacing: 0.5px;">Office Address</h4>
+          <p style="margin: 0; line-height: 1.6; color: #cbd5e1;">Business Center, Main Commercial Road,<br>Karachi, Pakistan</p>
+        </div>
+      </div>
+      <hr style="border: 0; border-top: 1px solid #1e293b; margin: 25px 0;">
+      <div style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; color: #64748b; font-size: 12px;">
+        <div>&copy; 2025 Prime Business Solutions. All Rights Reserved.</div>
+        <div style="font-style: italic;">University Assignment Project | Batch 2025</div>
+      </div>
+    </footer>
+
+  </div>
+
+</body>
+</html>

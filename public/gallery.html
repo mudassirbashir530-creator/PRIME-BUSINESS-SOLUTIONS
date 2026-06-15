@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script>
+    (function() {
+      try {
+        var originalFetch = window.fetch;
+        var currentFetch = originalFetch;
+        Object.defineProperty(window, 'fetch', {
+          configurable: true,
+          enumerable: true,
+          get: function() {
+            return currentFetch;
+          },
+          set: function(val) {
+            currentFetch = val;
+          }
+        });
+      } catch (e) {
+        console.warn('Unable to patch fetch getter/setter:', e);
+      }
+    })();
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prime Business Solutions | Gallery</title>
+</head>
+<body style="margin: 0; padding: 0; background-color: #f8fafc; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; color: #334155; line-height: 1.6;">
+
+  <!-- Outer page wrapper with background padding -->
+  <div id="wrapper" style="max-width: 1100px; margin: 40px auto; background-color: #ffffff; box-shadow: 0 10px 25px -5px rgba(30, 58, 138, 0.1), 0 8px 10px -6px rgba(30, 58, 138, 0.1); border-radius: 12px; overflow: hidden; border: 1px solid #e2e8f0;">
+    
+    <!-- Top Brand Header Banner -->
+    <header style="background-color: #1e3a8a; padding: 35px 30px; text-align: center; border-bottom: 4px solid #2563eb; background-image: linear-gradient(135deg, #1e3a8a 0%, #0f172a 100%);">
+      <div style="display: inline-flex; align-items: center; gap: 10px; margin-bottom: 5px;">
+        <div style="width: 32px; height: 32px; background-color: #ffffff; rounded: 4px; border-radius: 4px; display: flex; align-items: center; justify-content: center; font-weight: 900; color: #1e3a8a; font-size: 20px;">P</div>
+        <h1 id="brand-title" style="margin: 0; color: #ffffff; font-size: 34px; font-weight: 800; letter-spacing: 1px;">
+          PRIME BUSINESS SOLUTIONS
+        </h1>
+      </div>
+      <p style="margin: 5px 0 0 0; color: #93c5fd; font-size: 15px; font-style: italic; font-weight: 500; letter-spacing: 0.5px;">
+        Empowering Growth Through Innovation, Strategy & Operational Excellence
+      </p>
+    </header>
+
+    <!-- Navigation Bar Requirements -->
+    <nav style="background-color: #1e293b; padding: 14px 0; text-align: center; border-bottom: 4px solid #2563eb;">
+      <div style="display: flex; justify-content: center; flex-wrap: wrap; gap: 8px;">
+        <a id="nav-home" href="index.html" style="color: #e2e8f0; text-decoration: none; font-weight: 500; padding: 8px 18px; border-radius: 4px; font-size: 14px; transition: all 0.3s;" onmouseover="this.style.backgroundColor='#334155'; this.style.color='#ffffff';" onmouseout="this.style.backgroundColor='transparent'; this.style.color='#e2e8f0';">Home</a>
+        <a id="nav-about" href="about.html" style="color: #e2e8f0; text-decoration: none; font-weight: 500; padding: 8px 18px; border-radius: 4px; font-size: 14px; transition: all 0.3s;" onmouseover="this.style.backgroundColor='#334155'; this.style.color='#ffffff';" onmouseout="this.style.backgroundColor='transparent'; this.style.color='#e2e8f0';">About Us</a>
+        <a id="nav-services" href="services.html" style="color: #e2e8f0; text-decoration: none; font-weight: 500; padding: 8px 18px; border-radius: 4px; font-size: 14px; transition: all 0.3s;" onmouseover="this.style.backgroundColor='#334155'; this.style.color='#ffffff';" onmouseout="this.style.backgroundColor='transparent'; this.style.color='#e2e8f0';">Services</a>
+        <a id="nav-gallery" href="gallery.html" style="color: #ffffff; text-decoration: none; font-weight: 600; padding: 8px 18px; border-radius: 4px; font-size: 14px; background-color: #2563eb; transition: background-color 0.3s;" onmouseover="this.style.backgroundColor='#1d4ed8';" onmouseout="this.style.backgroundColor='#2563eb';">Gallery</a>
+        <a id="nav-contact" href="contact.html" style="color: #e2e8f0; text-decoration: none; font-weight: 500; padding: 8px 18px; border-radius: 4px; font-size: 14px; transition: all 0.3s;" onmouseover="this.style.backgroundColor='#334155'; this.style.color='#ffffff';" onmouseout="this.style.backgroundColor='transparent'; this.style.color='#e2e8f0';">Contact Us</a>
+        <a id="nav-faq" href="faq.html" style="color: #e2e8f0; text-decoration: none; font-weight: 500; padding: 8px 18px; border-radius: 4px; font-size: 14px; transition: all 0.3s;" onmouseover="this.style.backgroundColor='#334155'; this.style.color='#ffffff';" onmouseout="this.style.backgroundColor='transparent'; this.style.color='#e2e8f0';">FAQ</a>
+        <a id="nav-location" href="location.html" style="color: #e2e8f0; text-decoration: none; font-weight: 500; padding: 8px 18px; border-radius: 4px; font-size: 14px; transition: all 0.3s;" onmouseover="this.style.backgroundColor='#334155'; this.style.color='#ffffff';" onmouseout="this.style.backgroundColor='transparent'; this.style.color='#e2e8f0';">Location</a>
+      </div>
+    </nav>
+
+    <!-- Main Content Area -->
+    <main style="padding: 40px;">
+      
+      <!-- Section Header -->
+      <section style="margin-bottom: 40px; text-align: center;">
+        <h2 style="color: #1e3a8a; font-size: 30px; font-weight: 700; border-bottom: 2px solid #eff6ff; padding-bottom: 15px; margin-top: 0;">Our Corporate Showcase</h2>
+        <p style="font-size: 16px; max-width: 800px; margin: 15px auto 0 auto; color: #475569; line-height: 1.8;">
+          Take a sensory tour through our modern collaboration labs, project briefing forums, operational workspaces, and executive assemblies in Karachi.
+        </p>
+      </section>
+
+      <!-- Grid Image Container standard layouts -->
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px; margin-bottom: 40px;">
+        
+        <!-- Image Card 1 -->
+        <article style="background-color: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05); transition: transform 0.2s, box-shadow 0.2s;" onmouseover="this.style.transform='translateY(-4px)'; this.style.boxShadow='0 10px 15px -3px rgba(30, 58, 138, 0.15)';" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 4px 6px -1px rgba(0,0,0,0.05)';">
+          <img src="https://picsum.photos/seed/prime_gal_1/400/300" alt="Executive consultation workspace layout - Prime Business Solutions" style="width: 100%; height: 180px; object-fit: cover; border-bottom: 4px solid #1e3a8a; display: block;" referrerpolicy="no-referrer">
+          <div style="padding: 18px;">
+            <strong style="color: #1e3a8a; font-size: 15px; display: block; margin-bottom: 4px;">Executive Consultation Suite</strong>
+            <span style="font-size: 11px; color: #64748b; font-weight: bold; text-transform: uppercase; letter-spacing: 0.5px;">Advisory Center</span>
+            <p style="font-size: 13px; color: #475569; margin: 8px 0 0 0; line-height: 1.5;">Where clients and project supervisors coordinate daily parameters under clean, modern settings.</p>
+          </div>
+        </article>
+
+        <!-- Image Card 2 -->
+        <article style="background-color: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05); transition: transform 0.2s, box-shadow 0.2s;" onmouseover="this.style.transform='translateY(-4px)'; this.style.boxShadow='0 10px 15px -3px rgba(30, 58, 138, 0.15)';" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 4px 6px -1px rgba(0,0,0,0.05)';">
+          <img src="https://picsum.photos/seed/prime_gal_2/400/300" alt="Active board briefing meeting room - Prime Business Solutions" style="width: 100%; height: 180px; object-fit: cover; border-bottom: 4px solid #1e3a8a; display: block;" referrerpolicy="no-referrer">
+          <div style="padding: 18px;">
+            <strong style="color: #1e3a8a; font-size: 15px; display: block; margin-bottom: 4px;">Strategic Briefing Forums</strong>
+            <span style="font-size: 11px; color: #64748b; font-weight: bold; text-transform: uppercase; letter-spacing: 0.5px;">Collaboration Lab</span>
+            <p style="font-size: 13px; color: #475569; margin: 8px 0 0 0; line-height: 1.5;">Flexible spaces supporting team-level operational diagnostics and technical review sessions.</p>
+          </div>
+        </article>
+
+        <!-- Image Card 3 -->
+        <article style="background-color: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05); transition: transform 0.2s, box-shadow 0.2s;" onmouseover="this.style.transform='translateY(-4px)'; this.style.boxShadow='0 10px 15px -3px rgba(30, 58, 138, 0.15)';" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 4px 6px -1px rgba(0,0,0,0.05)';">
+          <img src="https://picsum.photos/seed/prime_gal_3/400/300" alt="Integrated digital workstations - Prime Business Solutions" style="width: 100%; height: 180px; object-fit: cover; border-bottom: 4px solid #1e3a8a; display: block;" referrerpolicy="no-referrer">
+          <div style="padding: 18px;">
+            <strong style="color: #1e3a8a; font-size: 15px; display: block; margin-bottom: 4px;">Administrative Workstation</strong>
+            <span style="font-size: 11px; color: #64748b; font-weight: bold; text-transform: uppercase; letter-spacing: 0.5px;">Staff Pipeline</span>
+            <p style="font-size: 13px; color: #475569; margin: 8px 0 0 0; line-height: 1.5;">Equipped workstations powering administrative support, call logs, and data analytics tasks.</p>
+          </div>
+        </article>
+
+        <!-- Image Card 4 -->
+        <article style="background-color: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05); transition: transform 0.2s, box-shadow 0.2s;" onmouseover="this.style.transform='translateY(-4px)'; this.style.boxShadow='0 10px 15px -3px rgba(30, 58, 138, 0.15)';" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 4px 6px -1px rgba(0,0,0,0.05)';">
+          <img src="https://picsum.photos/seed/prime_gal_4/400/300" alt="Boardroom general assemblies - Prime Business Solutions" style="width: 100%; height: 180px; object-fit: cover; border-bottom: 4px solid #1e3a8a; display: block;" referrerpolicy="no-referrer">
+          <div style="padding: 18px;">
+            <strong style="color: #1e3a8a; font-size: 15px; display: block; margin-bottom: 4px;">Executive Boardroom</strong>
+            <span style="font-size: 11px; color: #64748b; font-weight: bold; text-transform: uppercase; letter-spacing: 0.5px;">Corporate Assembly</span>
+            <p style="font-size: 13px; color: #475569; margin: 8px 0 0 0; line-height: 1.5;">Stately boardroom environment designed specifically for shareholder reporting and high-stake mergers.</p>
+          </div>
+        </article>
+
+      </div>
+
+    </main>
+
+    <!-- Footer Requirement -->
+    <footer style="background-color: #0f172a; color: #94a3b8; border-top: 5px solid #2563eb; padding: 45px 40px; font-size: 14px;">
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 30px; margin-bottom: 25px;">
+        <div style="flex: 1 1 250px;">
+          <h4 style="color: #ffffff; font-size: 16px; margin: 0 0 12px 0; font-weight: bold; text-transform: uppercase; letter-spacing: 0.5px;">Prime Business Solutions</h4>
+          <p style="margin: 0; line-height: 1.6; color: #94a3b8;">Your dependable, professional growth companion. We support businesses and startups to optimize, structure and build world-level brands.</p>
+        </div>
+        <div style="flex: 1 1 250px;">
+          <h4 style="color: #ffffff; font-size: 16px; margin: 0 0 12px 0; font-weight: bold; text-transform: uppercase; letter-spacing: 0.5px;">Contact Details</h4>
+          <p style="margin: 0 0 6px 0; color: #cbd5e1;"><strong>Phone:</strong> +92-21-1234567</p>
+          <p style="margin: 0; color: #cbd5e1;"><strong>Email:</strong> <a href="mailto:info@primebusinesssolutions.com" style="color: #93c5fd; text-decoration: none; font-weight: 500;">info@primebusinesssolutions.com</a></p>
+        </div>
+        <div style="flex: 1 1 250px;">
+          <h4 style="color: #ffffff; font-size: 16px; margin: 0 0 12px 0; font-weight: bold; text-transform: uppercase; letter-spacing: 0.5px;">Office Address</h4>
+          <p style="margin: 0; line-height: 1.6; color: #cbd5e1;">Business Center, Main Commercial Road,<br>Karachi, Pakistan</p>
+        </div>
+      </div>
+      <hr style="border: 0; border-top: 1px solid #1e293b; margin: 25px 0;">
+      <div style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; color: #64748b; font-size: 12px;">
+        <div>&copy; 2025 Prime Business Solutions. All Rights Reserved.</div>
+        <div style="font-style: italic;">University Assignment Project | Batch 2025</div>
+      </div>
+    </footer>
+
+  </div>
+
+</body>
+</html>

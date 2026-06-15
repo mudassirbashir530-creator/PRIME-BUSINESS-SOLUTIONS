@@ -1,0 +1,6 @@
+{
+  "name": "Prime Business Solutions",
+  "description": "A complete multi-page university assignment website for Prime Business Solutions, a business management consultancy firm, built with HTML and inline CSS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
